@@ -6,7 +6,12 @@ A responsive website for PES Vidyakendra, a preschool and primary school offerin
 
 This project is a static website built with HTML, CSS, and JavaScript, featuring Bootstrap for responsive design and AOS for animations. It includes admission forms integrated with Formspree for handling submissions.
 
-## Features
+## Featuresgit branch -M main
+git add .
+git commit -m "Initial commit - added all project files"
+git remote set-url origin https://github.com/pesvidyakendra2k25-ctrl/PES-WEB-0001.git
+git push -u origin main
+
 
 - **Responsive Design**: Optimized for desktop, tablet, and mobile devices
 - **Interactive Elements**: Sidebar navigation, animated sections, and hover effects
